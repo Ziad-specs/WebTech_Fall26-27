@@ -1,0 +1,48 @@
+
+body {
+    font-family: times new roman, sans-serif;
+    background-color: white;
+    color: #303654;
+}
+
+.card {
+    width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: antiquewhite;
+    border: 2px solid #9370DB;
+    border-left: 6px solid #9370DB;
+    border-radius: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.card img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#Reset {
+    padding: 10px 20px;
+    background-color: #c41818;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#Submit {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card h1 {
+    color: #621cef;
+}

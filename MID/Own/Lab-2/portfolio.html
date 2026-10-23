@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="card.css">
+</head>
+
+<body>
+
+    <div class="card">
+
+        <img src="mp.jpeg" height="100px" width="100px" alt="My Picture">
+
+        <h1>My Portfolio</h1>
+
+        <form>
+            <fieldset>
+                <legend>My Personal Information</legend>
+
+                <table>
+                    <tr>
+                        <td><label for="MyName">My Name:</label></td>
+                        <td><input type="text" id="MyName"
+                            placeholder="Enter Your Name" required></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="MyAge">My Age:</label></td>
+                        <td><input type="number" id="MyAge"
+                            placeholder="Enter Your Age" required></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="MyCGPA">My CGPA:</label></td>
+                        <td><input type="text" id="MyCGPA"
+                            placeholder="Enter Your CGPA" required></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="Education">Education:</label></td>
+                        <td>
+                            <select id="Education">
+                                <option>BSc in CSE</option>
+                                <option>HSC</option>
+                                <option>SSC</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="Year">Year:</label></td>
+                        <td><input type="number" id="Year"
+                            placeholder="Passing Year"></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="Board">Board:</label></td>
+                        <td><input type="text" id="Board"
+                            placeholder="Board Name"></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="School">School:</label></td>
+                        <td><input type="text" id="School"
+                            placeholder="School Name"></td>
+                    </tr>
+
+                    <tr>
+                        <td><label>Skills:</label></td>
+                        <td>
+                            <input type="checkbox" id="HTML" name="Skills">
+                            <label for="HTML">HTML</label>
+
+                            <input type="checkbox" id="CSS" name="Skills">
+                            <label for="CSS">CSS</label>
+
+                            <input type="checkbox" id="Cpp" name="Skills">
+                            <label for="Cpp">C++</label>
+
+                            <input type="checkbox" id="Python" name="Skills">
+                            <label for="Python">Python</label>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <button type="submit" id="Submit">Submit</button>
+            <button type="reset" id="Reset">Reset</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
