@@ -1,0 +1,38 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 40px;
+    background-color: rgb(24, 38, 194);
+    color: black;
+}
+h1{
+    color: rgb(0, 0, 10);
+    margin-bottom: 50px;
+}
+
+label{
+    display: block;
+    margin-bottom: 10px;
+    color: rgb(0, 0, 15);
+    font-weight: bold;
+}
+
+input{
+    width: 50%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border:1px solid;
+    border-radius: 5px;
+    background-color: azure;
+    box-sizing: border-box;
+}
+
+#submit{
+    padding: 10px 20px;
+    background-color: rgb(42, 165, 89);
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    cursor: pointer;
+}
+
